@@ -75,17 +75,12 @@ def info() -> dict:
         base["version"] = f"apache-sedona {sedona_version} / pyspark {pyspark_version}"
         base["error"] = jerr or "invalid java home"
         return base
-    root = project_root()
-    try:
-        java_display = str(jh.resolve().relative_to(root.resolve()))
-    except Exception:
-        java_display = "$JAVA_HOME"
     base.update(
         {
             "version": f"apache-sedona {sedona_version} / pyspark {pyspark_version} / Spark 4.1.4",
             "pyspark_version": pyspark_version,
             "sedona_version": sedona_version,
-            "java_home": java_display,
+            "java_home": str(jh),
             "available": True,
         }
     )

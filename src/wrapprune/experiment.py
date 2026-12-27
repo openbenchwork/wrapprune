@@ -172,6 +172,22 @@ def sedona_repro_summary(results: list[dict], engine_infos: dict) -> dict:
     }
 
 
+def _sanitize_engine_infos(engine_infos: dict, root: Path) -> dict:
+    """Copy engine info without machine-specific absolute runtime paths."""
+    out = {}
+    for name, info in engine_infos.items():
+        clean = dict(info)
+        for key in ("java_home", "python"):
+            if isinstance(clean.get(key), str):
+                val = clean[key]
+                try:
+                    clean[key] = str(Path(val).resolve().relative_to(root.resolve()))
+                except Exception:
+                    clean[key] = "$JAVA_HOME" if key == "java_home" else "<env>/" + Path(val).name
+        out[name] = clean
+    return out
+
+
 def build_environment(root: Path, engine_infos: dict) -> dict:
     return {
         "wrapprune_version": __version__,
