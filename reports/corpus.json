@@ -1,0 +1,5854 @@
+{
+  "cases": [
+    {
+      "ambiguous": false,
+      "case_id": "baseline_00_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        1.9,
+        -4.1,
+        3.1,
+        -2.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_00_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        5.9,
+        -5.1,
+        7.1,
+        -3.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_01_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        4.9,
+        -2.1,
+        6.1,
+        -0.8999999999999999
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_01_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        8.9,
+        -3.1,
+        10.1,
+        -1.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_02_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        7.9,
+        -0.1,
+        9.1,
+        1.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_02_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        11.9,
+        -1.1,
+        13.1,
+        0.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_03_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        10.9,
+        1.9,
+        12.1,
+        3.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_03_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        14.9,
+        0.8999999999999999,
+        16.1,
+        2.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_04_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        13.9,
+        3.9,
+        15.1,
+        5.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_04_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        17.9,
+        2.9,
+        19.1,
+        4.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_05_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/baseline_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        16.9,
+        -4.1,
+        18.1,
+        -2.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_05_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/baseline_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        18.9,
+        -2.1,
+        20.1,
+        -0.8999999999999999
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_06_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        19.9,
+        -2.1,
+        21.1,
+        -0.8999999999999999
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_06_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        23.9,
+        -3.1,
+        25.1,
+        -1.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_07_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/baseline_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        22.9,
+        -0.1,
+        23.5,
+        0.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_07_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/baseline_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        24.9,
+        1.8,
+        27.1,
+        2.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_08_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        25.9,
+        1.9,
+        27.1,
+        3.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_08_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        29.9,
+        0.8999999999999999,
+        31.1,
+        2.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_09_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_09.parquet",
+      "geometry_column": "geom",
+      "notes": "",
+      "query_bbox": [
+        28.9,
+        3.9,
+        30.1,
+        5.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_09_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_09.parquet",
+      "geometry_column": "geom",
+      "notes": "",
+      "query_bbox": [
+        32.9,
+        2.9,
+        34.1,
+        4.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_10_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        31.9,
+        -4.1,
+        33.1,
+        -2.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_10_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        35.9,
+        -5.1,
+        37.1,
+        -3.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_11_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/baseline_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        34.9,
+        -2.1,
+        36.1,
+        -0.8999999999999999
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_11_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/baseline_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        38.9,
+        -3.1,
+        40.1,
+        -1.9
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_12_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/baseline_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        37.9,
+        -0.1,
+        39.1,
+        1.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_12_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/baseline_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        39.9,
+        1.9,
+        41.1,
+        3.1
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_13_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/baseline_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        40.9,
+        1.9,
+        41.5,
+        2.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "baseline_13_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/baseline_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        42.9,
+        3.8,
+        45.1,
+        4.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_00_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        178.8,
+        -0.5,
+        179.2,
+        0.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_00_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.2,
+        -0.5,
+        -178.8,
+        0.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_01_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        179.3,
+        1.5,
+        179.7,
+        2.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_01_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.7,
+        1.5,
+        -179.3,
+        2.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_02_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        177.8,
+        -3.5,
+        178.2,
+        -2.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_02_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -178.2,
+        -3.5,
+        -177.8,
+        -2.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_03_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        179.0,
+        0.5,
+        179.39999999999998,
+        1.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_03_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.39999999999998,
+        0.5,
+        -179.0,
+        1.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_04_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        174.8,
+        4.5,
+        175.2,
+        5.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_04_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -175.2,
+        4.5,
+        -174.8,
+        5.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_05_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        179.70000000000002,
+        -6.5,
+        180.0,
+        -5.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_05_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -180.0,
+        -6.5,
+        -179.70000000000002,
+        -5.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_06_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        178.3,
+        0.0,
+        178.7,
+        1.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_06_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -178.7,
+        0.0,
+        -178.3,
+        1.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_07_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        175.8,
+        -2.0,
+        176.2,
+        -1.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_07_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -176.2,
+        -2.0,
+        -175.8,
+        -1.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_08_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        178.9,
+        3.5,
+        179.29999999999998,
+        4.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_08_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.29999999999998,
+        3.5,
+        -178.9,
+        4.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_09_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        177.0,
+        -3.0,
+        177.39999999999998,
+        -2.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_09_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -177.39999999999998,
+        -3.0,
+        -177.0,
+        -2.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_10_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        178.60000000000002,
+        -0.25,
+        179.0,
+        0.75
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_10_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.0,
+        -0.25,
+        -178.60000000000002,
+        0.75
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_11_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        173.8,
+        3.0,
+        174.2,
+        4.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_11_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -174.2,
+        3.0,
+        -173.8,
+        4.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_12_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        179.5,
+        -5.0,
+        179.89999999999998,
+        -4.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_12_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -179.89999999999998,
+        -5.0,
+        -179.5,
+        -4.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_13_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        175.3,
+        1.0,
+        175.7,
+        2.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "antimeridian_13_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -175.7,
+        1.0,
+        -175.3,
+        2.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_00_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        4.8,
+        5.3,
+        7.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_00_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        5.8,
+        6.3,
+        6.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_01_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        6.8,
+        6.8,
+        9.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_01_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        7.8,
+        7.8,
+        8.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_02_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        8.8,
+        8.3,
+        11.2,
+        9.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_02_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.8,
+        9.3,
+        10.2,
+        9.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_03_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        10.8,
+        9.8,
+        13.2,
+        11.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_03_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        11.8,
+        10.8,
+        12.2,
+        11.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_04_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        12.8,
+        5.3,
+        15.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_04_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        13.8,
+        6.3,
+        14.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_05_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        14.8,
+        6.8,
+        17.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_05_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        15.8,
+        7.8,
+        16.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_06_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        16.8,
+        8.3,
+        19.2,
+        9.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_06_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        17.8,
+        9.3,
+        18.2,
+        9.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_07_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        18.8,
+        9.8,
+        21.2,
+        11.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_07_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        19.8,
+        10.8,
+        20.2,
+        11.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_08_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        20.8,
+        5.3,
+        23.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_08_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        21.8,
+        6.3,
+        22.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_09_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        22.8,
+        6.8,
+        25.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_09_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        23.8,
+        7.8,
+        24.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_10_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        24.8,
+        8.8,
+        26.2,
+        10.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_10_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_10.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        25.8,
+        9.8,
+        27.2,
+        11.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_11_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        26.8,
+        10.3,
+        28.2,
+        11.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_11_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_11.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        27.8,
+        11.3,
+        29.2,
+        12.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_12_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        28.8,
+        5.8,
+        31.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_12_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_12.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        29.8,
+        6.3,
+        30.2,
+        6.7
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_13_q1",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3
+      ],
+      "file": "fixtures/corpus/z_bounds_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        30.8,
+        7.3,
+        33.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "z_bounds_13_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_13.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        31.8,
+        7.8,
+        32.2,
+        8.2
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_00_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_00_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_00.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_01_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_01_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_01.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_02_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_02_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_02.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_03_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_03_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_03.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_04_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_04_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_04.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_05_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_05_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_05.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_06_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_06_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_06.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_07_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_07_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_07.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_08_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_08_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_08.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_09_q1",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "nan_bounds_09_q2",
+      "category": "nan_bounds",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/nan_bounds_09.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.0,
+        0.0,
+        20.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_covering_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/control_covering.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        0.0,
+        0.0,
+        3.0,
+        3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_covering_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3,
+        4
+      ],
+      "file": "fixtures/corpus/control_covering.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        99.0,
+        99.0,
+        102.0,
+        102.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_named_geom_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/control_named_geom.parquet",
+      "geometry_column": "geom",
+      "notes": "",
+      "query_bbox": [
+        -6.0,
+        -6.0,
+        -3.0,
+        -3.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_named_geom_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3
+      ],
+      "file": "fixtures/corpus/control_named_geom.parquet",
+      "geometry_column": "geom",
+      "notes": "",
+      "query_bbox": [
+        49.0,
+        49.0,
+        51.0,
+        51.0
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_plain_v100_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/control_plain_v100.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        -0.5,
+        -0.5,
+        0.5,
+        0.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_plain_v100_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3
+      ],
+      "file": "fixtures/corpus/control_plain_v100.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        9.5,
+        9.5,
+        10.5,
+        10.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_bbox_omitted_q1",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "file": "fixtures/corpus/control_bbox_omitted.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        2.5,
+        2.5,
+        4.5,
+        4.5
+      ],
+      "query_kind": "intersects_box"
+    },
+    {
+      "ambiguous": false,
+      "case_id": "control_bbox_omitted_q2",
+      "category": "baseline_xy",
+      "expected_row_ids": [
+        3
+      ],
+      "file": "fixtures/corpus/control_bbox_omitted.parquet",
+      "geometry_column": "geometry",
+      "notes": "",
+      "query_bbox": [
+        79.0,
+        79.0,
+        81.0,
+        81.0
+      ],
+      "query_kind": "intersects_box"
+    }
+  ],
+  "categories": {
+    "antimeridian": {
+      "cases": 28,
+      "files": 14
+    },
+    "baseline_xy": {
+      "cases": 36,
+      "files": 18
+    },
+    "nan_bounds": {
+      "cases": 20,
+      "files": 10
+    },
+    "z_bounds": {
+      "cases": 28,
+      "files": 14
+    }
+  },
+  "corpus_version": "1",
+  "files": [
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_00_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            1.9,
+            -4.1,
+            3.1,
+            -2.9
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_00_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            5.9,
+            -5.1,
+            7.1,
+            -3.9
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_00.parquet",
+      "file_bbox": [
+        2.0,
+        -5.0,
+        11.0,
+        -2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "d95a883e310214bf83f2c42537cf37d20461dd956401e485c17f2dccc4b325ea",
+      "size_bytes": 3704,
+      "stem": "baseline_00",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_01_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            4.9,
+            -2.1,
+            6.1,
+            -0.8999999999999999
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_01_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            8.9,
+            -3.1,
+            10.1,
+            -1.9
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_01.parquet",
+      "file_bbox": [
+        5.0,
+        -3.0,
+        14.0,
+        0.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "9c6bd9554b7ae374786307062529d497c365f9cdfe738ee140f07ec7e2d17766",
+      "size_bytes": 4038,
+      "stem": "baseline_01",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_02_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            7.9,
+            -0.1,
+            9.1,
+            1.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_02_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            11.9,
+            -1.1,
+            13.1,
+            0.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_02.parquet",
+      "file_bbox": [
+        8.0,
+        -1.0,
+        17.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "c5ce830a18bf4f42a4b1f5b34d2e1ffe48350e5ce154a941587912f2c870c781",
+      "size_bytes": 4036,
+      "stem": "baseline_02",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_03_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            10.9,
+            1.9,
+            12.1,
+            3.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_03_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            14.9,
+            0.8999999999999999,
+            16.1,
+            2.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_03.parquet",
+      "file_bbox": [
+        11.0,
+        1.0,
+        20.0,
+        4.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": false,
+      "notes": "normal 2D control; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "e9a6edff17612c5e505aa09d13f02960e73952eb6295a6dafa7a2f28fbc21d24",
+      "size_bytes": 1671,
+      "stem": "baseline_03",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_04_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            13.9,
+            3.9,
+            15.1,
+            5.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_04_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            17.9,
+            2.9,
+            19.1,
+            4.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_04.parquet",
+      "file_bbox": [
+        14.0,
+        3.0,
+        23.0,
+        6.0
+      ],
+      "geo_version": "1.0.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "fd5f3e9d68de1c125c6fd4e362c395ce6480356979c8dbae53a09c182152371c",
+      "size_bytes": 4039,
+      "stem": "baseline_04",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_05_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/baseline_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            16.9,
+            -4.1,
+            18.1,
+            -2.9
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_05_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/baseline_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            18.9,
+            -2.1,
+            20.1,
+            -0.8999999999999999
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_05.parquet",
+      "file_bbox": [
+        17.0,
+        -5.0,
+        26.0,
+        -1.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "0b3fdf1355da9195a5faec03378d72427861f1e5a6382a10ee422c724ca3e864",
+      "size_bytes": 3781,
+      "stem": "baseline_05",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_06_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            19.9,
+            -2.1,
+            21.1,
+            -0.8999999999999999
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_06_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            23.9,
+            -3.1,
+            25.1,
+            -1.9
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_06.parquet",
+      "file_bbox": [
+        20.0,
+        -3.0,
+        29.0,
+        0.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "007250a2b65e41a892f2b083f32edbd363aa93115ebe460b520998f9e6d8ec2e",
+      "size_bytes": 3704,
+      "stem": "baseline_06",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_07_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/baseline_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            22.9,
+            -0.1,
+            23.5,
+            0.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_07_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/baseline_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            24.9,
+            1.8,
+            27.1,
+            2.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_07.parquet",
+      "file_bbox": [
+        23.0,
+        -2.0,
+        32.0,
+        4.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "dca326e85900e12bcc6bb8c6dce255e60a7102f86a14766b33f61e3482403516",
+      "size_bytes": 3737,
+      "stem": "baseline_07",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_08_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            25.9,
+            1.9,
+            27.1,
+            3.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_08_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            29.9,
+            0.8999999999999999,
+            31.1,
+            2.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_08.parquet",
+      "file_bbox": [
+        26.0,
+        1.0,
+        35.0,
+        4.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "b0f82cbfa2d705e24b4579da2d01832437c273d0e1713979f470e3f8acb7db4c",
+      "size_bytes": 4039,
+      "stem": "baseline_08",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_09_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_09.parquet",
+          "geometry_column": "geom",
+          "notes": "",
+          "query_bbox": [
+            28.9,
+            3.9,
+            30.1,
+            5.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_09_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_09.parquet",
+          "geometry_column": "geom",
+          "notes": "",
+          "query_bbox": [
+            32.9,
+            2.9,
+            34.1,
+            4.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_09.parquet",
+      "file_bbox": [
+        29.0,
+        3.0,
+        38.0,
+        6.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geom",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control; geometry column named geom",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "51112d6c3dfce49c655714b4c395eba7ea4776a202ec82f268ed9f90ddd6ff75",
+      "size_bytes": 3665,
+      "stem": "baseline_09",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_10_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            31.9,
+            -4.1,
+            33.1,
+            -2.9
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_10_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            35.9,
+            -5.1,
+            37.1,
+            -3.9
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_10.parquet",
+      "file_bbox": [
+        32.0,
+        -5.0,
+        41.0,
+        -2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": false,
+      "notes": "normal 2D control; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "e3f1993241c4363e0081cf00034f2350efaabe8d226fbcc809fd37424dbd6599",
+      "size_bytes": 2072,
+      "stem": "baseline_10",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_11_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/baseline_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            34.9,
+            -2.1,
+            36.1,
+            -0.8999999999999999
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_11_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/baseline_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            38.9,
+            -3.1,
+            40.1,
+            -1.9
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": true,
+      "file": "fixtures/corpus/baseline_11.parquet",
+      "file_bbox": [
+        35.0,
+        -3.0,
+        44.0,
+        0.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control; covering bbox column",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "b39b86c9fb584341c3f3f4ab50190fee9da612f622a531f42c4405f6a1e5c16c",
+      "size_bytes": 7290,
+      "stem": "baseline_11",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_12_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/baseline_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            37.9,
+            -0.1,
+            39.1,
+            1.1
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_12_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/baseline_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            39.9,
+            1.9,
+            41.1,
+            3.1
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_12.parquet",
+      "file_bbox": [
+        38.0,
+        -1.0,
+        47.0,
+        3.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "61377528314337f70e314317424b48d31a68e9a3b946116ace26b6999ada413e",
+      "size_bytes": 3783,
+      "stem": "baseline_12",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "baseline_13_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/baseline_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            40.9,
+            1.9,
+            41.5,
+            2.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "baseline_13_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/baseline_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            42.9,
+            3.8,
+            45.1,
+            4.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/baseline_13.parquet",
+      "file_bbox": [
+        41.0,
+        0.0,
+        50.0,
+        6.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "normal 2D control",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "29a9fe210dfbe824e6232c34d0a13d59649b126d1ec9bbfcb18496be841dfe2c",
+      "size_bytes": 3739,
+      "stem": "baseline_13",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_00_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            178.8,
+            -0.5,
+            179.2,
+            0.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_00_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.2,
+            -0.5,
+            -178.8,
+            0.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_00.parquet",
+      "file_bbox": [
+        176.0,
+        -0.2,
+        -176.0,
+        0.2
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 6,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "2a95bae55bc76bdbc99173f1f374ac4b63407e3827f418d7b887b2e5833521e7",
+      "size_bytes": 4060,
+      "stem": "antimeridian_00",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_01_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            179.3,
+            1.5,
+            179.7,
+            2.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_01_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.7,
+            1.5,
+            -179.3,
+            2.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_01.parquet",
+      "file_bbox": [
+        179.0,
+        1.9,
+        -179.0,
+        2.1
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 1,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; wrapped native GeospatialStatistics",
+      "patches": [
+        {
+          "bbox_values": [
+            179.0,
+            -179.0,
+            1.9,
+            2.1
+          ],
+          "row_group": 0
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "a92745c9a0b9f4d15b4e15248e120f0d7f9325807571cbccc0c4b899a2565a76",
+      "size_bytes": 3354,
+      "stem": "antimeridian_01",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_02_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            177.8,
+            -3.5,
+            178.2,
+            -2.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_02_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -178.2,
+            -3.5,
+            -177.8,
+            -2.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_02.parquet",
+      "file_bbox": [
+        176.0,
+        -3.1,
+        -177.0,
+        -2.8
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 3,
+      "n_rows": 5,
+      "native_geometry_stats": false,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "d445124415c99b8aaade218753caf94f30e442b79f237a5a79a2de5706aab1ce",
+      "size_bytes": 2073,
+      "stem": "antimeridian_02",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_03_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            179.0,
+            0.5,
+            179.39999999999998,
+            1.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_03_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.39999999999998,
+            0.5,
+            -179.0,
+            1.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_03.parquet",
+      "file_bbox": [
+        178.2,
+        0.9,
+        -178.2,
+        1.1
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 1,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; wrapped native GeospatialStatistics",
+      "patches": [
+        {
+          "bbox_values": [
+            178.2,
+            -178.2,
+            0.9,
+            1.1
+          ],
+          "row_group": 0
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "4f6e9355b8d35b577ce881ad1845c13a8b25f2c3cbcd395f0561dac49e0deae6",
+      "size_bytes": 3361,
+      "stem": "antimeridian_03",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_04_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            174.8,
+            4.5,
+            175.2,
+            5.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_04_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -175.2,
+            4.5,
+            -174.8,
+            5.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_04.parquet",
+      "file_bbox": [
+        174.0,
+        4.9,
+        -174.0,
+        5.1
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "36a117915f25a028790f31f05f26e0aa588ce2f39475d8c7a0b445ec7130bcc0",
+      "size_bytes": 3692,
+      "stem": "antimeridian_04",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_05_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            179.70000000000002,
+            -6.5,
+            180.0,
+            -5.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_05_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -180.0,
+            -6.5,
+            -179.70000000000002,
+            -5.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_05.parquet",
+      "file_bbox": [
+        179.4,
+        -6.1,
+        -179.4,
+        -5.9
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": false,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "fb61a39c143432a56b60c97f4c91ca13509745b53ba0dd69ad190f1e0aa149c1",
+      "size_bytes": 1673,
+      "stem": "antimeridian_05",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_06_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            178.3,
+            0.0,
+            178.7,
+            1.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_06_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -178.7,
+            0.0,
+            -178.3,
+            1.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_06.parquet",
+      "file_bbox": [
+        176.5,
+        0.4,
+        -177.5,
+        0.7
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; wrapped native GeospatialStatistics",
+      "patches": [
+        {
+          "bbox_values": [
+            177.5,
+            -177.5,
+            0.4,
+            0.6
+          ],
+          "row_group": 0
+        },
+        {
+          "bbox_values": [
+            176.5,
+            176.5,
+            0.7,
+            0.7
+          ],
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "0c1dde2cfa1e9067301635e482804a6ce99e424d2a53d581f0e76bc8ba5d8c99",
+      "size_bytes": 3708,
+      "stem": "antimeridian_06",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_07_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            175.8,
+            -2.0,
+            176.2,
+            -1.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_07_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -176.2,
+            -2.0,
+            -175.8,
+            -1.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_07.parquet",
+      "file_bbox": [
+        175.0,
+        -1.6,
+        -175.0,
+        -1.4
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "61db5dbb4c2fc7b4b4fb6b9c0b3dce9c42539421b13030ac0204dcd4e8d671fd",
+      "size_bytes": 3693,
+      "stem": "antimeridian_07",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_08_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            178.9,
+            3.5,
+            179.29999999999998,
+            4.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_08_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.29999999999998,
+            3.5,
+            -178.9,
+            4.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_08.parquet",
+      "file_bbox": [
+        178.1,
+        3.9,
+        -178.1,
+        4.1
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 1,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; wrapped native GeospatialStatistics",
+      "patches": [
+        {
+          "bbox_values": [
+            178.1,
+            -178.1,
+            3.9,
+            4.1
+          ],
+          "row_group": 0
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "262de21a974a318d87948818c79ea2b09ddee5ca6dfa0becae411a93e102e8dc",
+      "size_bytes": 3360,
+      "stem": "antimeridian_08",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_09_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            177.0,
+            -3.0,
+            177.39999999999998,
+            -2.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_09_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -177.39999999999998,
+            -3.0,
+            -177.0,
+            -2.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_09.parquet",
+      "file_bbox": [
+        176.2,
+        -2.6,
+        -176.2,
+        -2.4
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": false,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "f25f955fb18c291ae0c70bc769fe304b05a7f4bb05751407624e9776dd26d7c9",
+      "size_bytes": 1672,
+      "stem": "antimeridian_09",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_10_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            178.60000000000002,
+            -0.25,
+            179.0,
+            0.75
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_10_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.0,
+            -0.25,
+            -178.60000000000002,
+            0.75
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_10.parquet",
+      "file_bbox": [
+        177.8,
+        0.15,
+        -177.8,
+        0.35
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "8a6afd7bbd5e94875cac30f598e0a50b5c5c19e3b9d317c3aaf6d00bbd3f5401",
+      "size_bytes": 3704,
+      "stem": "antimeridian_10",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_11_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            173.8,
+            3.0,
+            174.2,
+            4.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_11_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -174.2,
+            3.0,
+            -173.8,
+            4.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_11.parquet",
+      "file_bbox": [
+        172.0,
+        3.4,
+        -173.0,
+        3.7
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 5,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; wrapped native GeospatialStatistics",
+      "patches": [
+        {
+          "bbox_values": [
+            173.0,
+            -173.0,
+            3.4,
+            3.6
+          ],
+          "row_group": 0
+        },
+        {
+          "bbox_values": [
+            172.0,
+            172.0,
+            3.7,
+            3.7
+          ],
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "d7cfedf4b35f68667bfca2acdffbf600d0d0e9c21180900bc61c9fe212b22aff",
+      "size_bytes": 3707,
+      "stem": "antimeridian_11",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_12_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            179.5,
+            -5.0,
+            179.89999999999998,
+            -4.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_12_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -179.89999999999998,
+            -5.0,
+            -179.5,
+            -4.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_12.parquet",
+      "file_bbox": [
+        178.7,
+        -4.6,
+        -178.7,
+        -4.4
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "f47d30b503b944ac961bfc4c541f948577ef9a4fba583bd30cd0c0b625bb17fa",
+      "size_bytes": 3702,
+      "stem": "antimeridian_12",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_13_q1",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/antimeridian_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            175.3,
+            1.0,
+            175.7,
+            2.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "antimeridian_13_q2",
+          "category": "antimeridian",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/antimeridian_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -175.7,
+            1.0,
+            -175.3,
+            2.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "antimeridian",
+      "covering": false,
+      "file": "fixtures/corpus/antimeridian_13.parquet",
+      "file_bbox": [
+        174.5,
+        1.4,
+        -174.5,
+        1.6
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": false,
+      "notes": "valid antimeridian dataset; wrapped RFC7946 file bbox; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "2696ed9ad32016e89d747cfa22a4f6e2fd276237d87ee4e40d1529c6aac6a52a",
+      "size_bytes": 1662,
+      "stem": "antimeridian_13",
+      "wrapping_bbox": true
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_00_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            4.8,
+            5.3,
+            7.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_00_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            5.8,
+            6.3,
+            6.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_00.parquet",
+      "file_bbox": [
+        5.0,
+        5.5,
+        0.0,
+        7.0,
+        6.5,
+        100.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "a0f9674ab7bbb6e4f31694f32c35fa234e9042f2c9e39ff8890a7e169a9b91e7",
+      "size_bytes": 3749,
+      "stem": "z_bounds_00",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_01_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            6.8,
+            6.8,
+            9.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_01_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            7.8,
+            7.8,
+            8.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_01.parquet",
+      "file_bbox": [
+        7.0,
+        7.0,
+        0.25,
+        9.0,
+        8.0,
+        103.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "136b677214dff18d78ced9dd8608899f3f92784c3ef12656f062df62cb82769a",
+      "size_bytes": 3752,
+      "stem": "z_bounds_01",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_02_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            8.8,
+            8.3,
+            11.2,
+            9.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_02_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.8,
+            9.3,
+            10.2,
+            9.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_02.parquet",
+      "file_bbox": [
+        9.0,
+        8.5,
+        0.5,
+        11.0,
+        9.5,
+        106.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": false,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "4dd16db04ec2d591569ab43c7ff3501283861e636d7e882fc65b2f78dfac5e4a",
+      "size_bytes": 1745,
+      "stem": "z_bounds_02",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_03_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            10.8,
+            9.8,
+            13.2,
+            11.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_03_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            11.8,
+            10.8,
+            12.2,
+            11.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_03.parquet",
+      "file_bbox": [
+        11.0,
+        10.0,
+        0.75,
+        13.0,
+        11.0,
+        109.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "fd3c332bb9bcd3fa5990386cc1dab3158a3ac49dcc70a4834ecd6d4105c38d7c",
+      "size_bytes": 3764,
+      "stem": "z_bounds_03",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_04_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            12.8,
+            5.3,
+            15.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_04_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            13.8,
+            6.3,
+            14.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_04.parquet",
+      "file_bbox": [
+        13.0,
+        5.5,
+        1.0,
+        15.0,
+        6.5,
+        112.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "56be942161f1054f8af7db5d6d7cdc4aa15f513542a81655817e7b452c43e6b9",
+      "size_bytes": 3753,
+      "stem": "z_bounds_04",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_05_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            14.8,
+            6.8,
+            17.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_05_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            15.8,
+            7.8,
+            16.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_05.parquet",
+      "file_bbox": [
+        15.0,
+        7.0,
+        1.25,
+        17.0,
+        8.0,
+        115.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "a5976046cc5687539556a0011f39956c8f839862e1d4f3e21036c0c92cd27d25",
+      "size_bytes": 3762,
+      "stem": "z_bounds_05",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_06_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            16.8,
+            8.3,
+            19.2,
+            9.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_06_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            17.8,
+            9.3,
+            18.2,
+            9.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_06.parquet",
+      "file_bbox": [
+        17.0,
+        8.5,
+        1.5,
+        19.0,
+        9.5,
+        118.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "51a247b196f4678d7828f62171eba2881734e8ed0812b8dcd730776c8ead1194",
+      "size_bytes": 3753,
+      "stem": "z_bounds_06",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_07_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            18.8,
+            9.8,
+            21.2,
+            11.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_07_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            19.8,
+            10.8,
+            20.2,
+            11.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_07.parquet",
+      "file_bbox": [
+        19.0,
+        10.0,
+        1.75,
+        21.0,
+        11.0,
+        121.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": false,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin; plain binary column",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "cac440f8437cb6806bdace79e2fb309858a2acc18c97345340bc629e31919812",
+      "size_bytes": 1759,
+      "stem": "z_bounds_07",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_08_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            20.8,
+            5.3,
+            23.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_08_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            21.8,
+            6.3,
+            22.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_08.parquet",
+      "file_bbox": [
+        21.0,
+        5.5,
+        2.0,
+        23.0,
+        6.5,
+        124.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "504d6747ef5326d73042940e6efde0cc53bd2019674c7243307c7473a49080cc",
+      "size_bytes": 3753,
+      "stem": "z_bounds_08",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_09_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            22.8,
+            6.8,
+            25.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_09_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            23.8,
+            7.8,
+            24.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_09.parquet",
+      "file_bbox": [
+        23.0,
+        7.0,
+        2.25,
+        25.0,
+        8.0,
+        127.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; 6-value GeoParquet bbox (GDAL style); zmin < query xmin",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "951dc354ac9ec524fb6340c9543138242cd4bc5ee69a9d4389852d2ffae73a49",
+      "size_bytes": 3762,
+      "stem": "z_bounds_09",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_10_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            24.8,
+            8.8,
+            26.2,
+            10.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_10_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_10.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            25.8,
+            9.8,
+            27.2,
+            11.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_10.parquet",
+      "file_bbox": [
+        25.0,
+        9.0,
+        27.0,
+        11.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; control with 4-value XY-only metadata bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "f7a27549722a2016c56063db53e87c2c5d67a3583e287cc5519db427a9a2e849",
+      "size_bytes": 3730,
+      "stem": "z_bounds_10",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_11_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            26.8,
+            10.3,
+            28.2,
+            11.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_11_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_11.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            27.8,
+            11.3,
+            29.2,
+            12.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_11.parquet",
+      "file_bbox": [
+        27.0,
+        10.5,
+        29.0,
+        12.5
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZ points; control with 4-value XY-only metadata bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "1bd4bd61a3e82411682b0975d5c168ba19e27034bf9f1efb93cfd10953318f7f",
+      "size_bytes": 3731,
+      "stem": "z_bounds_11",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_12_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            28.8,
+            5.8,
+            31.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_12_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_12.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            29.8,
+            6.3,
+            30.2,
+            6.7
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_12.parquet",
+      "file_bbox": [
+        29.0,
+        6.0,
+        0.0,
+        0.0,
+        31.0,
+        6.5,
+        40.0,
+        10.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZM points; 8-value GeoParquet bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "0251ca6935aef1e9a7f13f44756da4973a1a8b93260bee0016305d3443d3cfd1",
+      "size_bytes": 3828,
+      "stem": "z_bounds_12",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_13_q1",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3
+          ],
+          "file": "fixtures/corpus/z_bounds_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            30.8,
+            7.3,
+            33.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "z_bounds_13_q2",
+          "category": "z_bounds",
+          "expected_row_ids": [
+            2
+          ],
+          "file": "fixtures/corpus/z_bounds_13.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            31.8,
+            7.8,
+            32.2,
+            8.2
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "z_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/z_bounds_13.parquet",
+      "file_bbox": [
+        31.0,
+        7.5,
+        0.0,
+        0.0,
+        33.0,
+        8.0,
+        40.0,
+        10.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "XYZM points; 8-value GeoParquet bbox",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "c289f4f849d1adb802eca0f24ad5ec3a03ee4c6c7761fc14f3a33ffc34e6da8e",
+      "size_bytes": 3829,
+      "stem": "z_bounds_13",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_00_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_00_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_00.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_00.parquet",
+      "file_bbox": [
+        1.0,
+        1.0,
+        11.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmax": null,
+            "xmin": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "xmax": null,
+            "xmin": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "5a90be6b54e135eb3914f3ee8cdb11d537bb2e9a3a262187710cb2539cdbf9b5",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_00",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_01_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_01_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_01.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_01.parquet",
+      "file_bbox": [
+        1.5,
+        1.0,
+        11.5,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "ymax": null,
+            "ymin": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "ymax": null,
+            "ymin": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "056448cbdc3e1df1e0f059c8f4a2a7fabdc008cf6f2d7f011559a224b9bfce08",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_01",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_02_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_02_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_02.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_02.parquet",
+      "file_bbox": [
+        2.0,
+        1.0,
+        12.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmax": null,
+            "xmin": null,
+            "ymax": null,
+            "ymin": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "xmax": null,
+            "xmin": null,
+            "ymax": null,
+            "ymin": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "5d27388e5d2e29b94ef49681517264fad11edcc1e95af6420a68d138fadbee8e",
+      "size_bytes": 3686,
+      "stem": "nan_bounds_02",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_03_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_03_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_03.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_03.parquet",
+      "file_bbox": [
+        2.5,
+        1.0,
+        12.5,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmin": null
+          },
+          "row_group": 0
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "3de96b3ee1179af7bdbbd33e6d772a027634a072527c72527c8f71d1ecf8d7a6",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_03",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_04_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_04_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_04.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_04.parquet",
+      "file_bbox": [
+        3.0,
+        1.0,
+        13.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "ymax": null,
+            "ymin": null
+          },
+          "row_group": 0
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "9688975e26b17ea217bc2751cd187e59de541b0b73fcf80e8d37ecc15fd95512",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_04",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_05_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_05_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_05.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_05.parquet",
+      "file_bbox": [
+        3.5,
+        1.0,
+        13.5,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmax": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "39bb20a2474f0162851f39032272f275531cbd2d20c2296b0e53b8b9ba3663db",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_05",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_06_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_06_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_06.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_06.parquet",
+      "file_bbox": [
+        4.0,
+        1.0,
+        14.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmin": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "xmin": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "542172c278d7f2bf944d4ae6a8876e7dbce8727acee2d832e0f1dbef68bdfbf2",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_06",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_07_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_07_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_07.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_07.parquet",
+      "file_bbox": [
+        4.5,
+        1.0,
+        14.5,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmax": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "23d883d0b23dd620f85e72cc04f68c9d1c648970a116e31c3df5257f81c71ec2",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_07",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_08_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_08_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_08.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_08.parquet",
+      "file_bbox": [
+        5.0,
+        1.0,
+        15.0,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "ymin": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "ymin": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "614359aaf92ac65cf11cda41bb9675ef02c713671871d2d5d105426a2daf386a",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_08",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_09_q1",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "nan_bounds_09_q2",
+          "category": "nan_bounds",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/nan_bounds_09.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.0,
+            0.0,
+            20.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "nan_bounds",
+      "covering": false,
+      "file": "fixtures/corpus/nan_bounds_09.parquet",
+      "file_bbox": [
+        5.5,
+        1.0,
+        15.5,
+        2.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "valid WKB geometries; file geo bbox valid; native column-chunk GeospatialStatistics patched with NaN bounds",
+      "patches": [
+        {
+          "bbox_updates": {
+            "xmin": null,
+            "ymax": null
+          },
+          "row_group": 0
+        },
+        {
+          "bbox_updates": {
+            "xmin": null,
+            "ymax": null
+          },
+          "row_group": 1
+        }
+      ],
+      "plain_binary": false,
+      "sha256": "c8f0a758a8402b6627d86ec224730612e71d4b13c54518cf0213a16dbb4bffa4",
+      "size_bytes": 3687,
+      "stem": "nan_bounds_09",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "control_covering_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/control_covering.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            0.0,
+            0.0,
+            3.0,
+            3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "control_covering_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3,
+            4
+          ],
+          "file": "fixtures/corpus/control_covering.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            99.0,
+            99.0,
+            102.0,
+            102.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": true,
+      "file": "fixtures/corpus/control_covering.parquet",
+      "file_bbox": [
+        1.0,
+        1.0,
+        101.0,
+        101.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 4,
+      "native_geometry_stats": true,
+      "notes": "GeoParquet 1.1 covering bbox struct column",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "1bc2a39fdced4e46f64207f8f30cfa980bb193246d4f43eb2e6ef4fdbff587d0",
+      "size_bytes": 6106,
+      "stem": "control_covering",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "control_named_geom_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/control_named_geom.parquet",
+          "geometry_column": "geom",
+          "notes": "",
+          "query_bbox": [
+            -6.0,
+            -6.0,
+            -3.0,
+            -3.0
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "control_named_geom_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3
+          ],
+          "file": "fixtures/corpus/control_named_geom.parquet",
+          "geometry_column": "geom",
+          "notes": "",
+          "query_bbox": [
+            49.0,
+            49.0,
+            51.0,
+            51.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/control_named_geom.parquet",
+      "file_bbox": [
+        -5.0,
+        -5.0,
+        50.0,
+        50.0
+      ],
+      "geo_version": "1.1.0",
+      "geometry_column": "geom",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "non-default geometry column name geom",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "eed48b56f2336721d40a0d95a68fce7d8a7134bebf586221dbb2f1722338d682",
+      "size_bytes": 3635,
+      "stem": "control_named_geom",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "control_plain_v100_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1
+          ],
+          "file": "fixtures/corpus/control_plain_v100.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            -0.5,
+            -0.5,
+            0.5,
+            0.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "control_plain_v100_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3
+          ],
+          "file": "fixtures/corpus/control_plain_v100.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            9.5,
+            9.5,
+            10.5,
+            10.5
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/control_plain_v100.parquet",
+      "file_bbox": [
+        0.0,
+        0.0,
+        10.0,
+        10.0
+      ],
+      "geo_version": "1.0.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": false,
+      "notes": "classic plain binary WKB, GeoParquet 1.0.0 metadata",
+      "patches": [],
+      "plain_binary": true,
+      "sha256": "5830be730d1a714c303868f00ad466cd1cb5e018ae46eb9a724a84c4406f3349",
+      "size_bytes": 1635,
+      "stem": "control_plain_v100",
+      "wrapping_bbox": false
+    },
+    {
+      "cases": [
+        {
+          "ambiguous": false,
+          "case_id": "control_bbox_omitted_q1",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "file": "fixtures/corpus/control_bbox_omitted.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            2.5,
+            2.5,
+            4.5,
+            4.5
+          ],
+          "query_kind": "intersects_box"
+        },
+        {
+          "ambiguous": false,
+          "case_id": "control_bbox_omitted_q2",
+          "category": "baseline_xy",
+          "expected_row_ids": [
+            3
+          ],
+          "file": "fixtures/corpus/control_bbox_omitted.parquet",
+          "geometry_column": "geometry",
+          "notes": "",
+          "query_bbox": [
+            79.0,
+            79.0,
+            81.0,
+            81.0
+          ],
+          "query_kind": "intersects_box"
+        }
+      ],
+      "category": "baseline_xy",
+      "covering": false,
+      "file": "fixtures/corpus/control_bbox_omitted.parquet",
+      "file_bbox": null,
+      "geo_version": "1.1.0",
+      "geometry_column": "geometry",
+      "n_row_groups": 2,
+      "n_rows": 3,
+      "native_geometry_stats": true,
+      "notes": "GeoParquet metadata without bbox (must not prune)",
+      "patches": [],
+      "plain_binary": false,
+      "sha256": "ab19c5b09b6dc13b37f3b772b02b27312e5a88d17545f62a8e6c765a1f11ad71",
+      "size_bytes": 3596,
+      "stem": "control_bbox_omitted",
+      "wrapping_bbox": false
+    }
+  ],
+  "n_ambiguous_cases": 0,
+  "n_cases": 112,
+  "n_files": 56
+}

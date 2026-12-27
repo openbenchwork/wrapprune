@@ -1,0 +1,172 @@
+{
+  "caveat": null,
+  "cited_issue": false,
+  "dataset_directory": "fixtures/divergences/sedonadb_native_geostats_column_order/dataset",
+  "engine": "sedonadb",
+  "engine_version": "0.5.0",
+  "expected_row_ids": [
+    1,
+    2
+  ],
+  "files": [
+    "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/a.parquet",
+    "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/b.parquet"
+  ],
+  "files_meta": [
+    {
+      "path": "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/a.parquet",
+      "sha256": "6e3e15d0588d2de1d84039f89301c616b445fdd5955578705b061882347aee94",
+      "size_bytes": 5720
+    },
+    {
+      "path": "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/b.parquet",
+      "sha256": "7a979c7cf138641899893e26de5ee76bb6c3578b046dc7f6aee1fa000ba71d9a",
+      "size_bytes": 5720
+    }
+  ],
+  "fixture_id": "sedonadb_native_geostats_column_order",
+  "fixture_size_bytes": 11440,
+  "geometry_column": "geom",
+  "matches_off": true,
+  "mechanism": "native row-group GeoStatistics mapped to table schema positions instead of file column names",
+  "minimization": {
+    "final_params": {
+      "geom_xy": [
+        0.0,
+        0.0
+      ],
+      "other_xy": [
+        100.0,
+        100.0
+      ],
+      "query_half": 0.5,
+      "rows": 1,
+      "swap": false
+    },
+    "initial_params": {
+      "geom_xy": [
+        0.0,
+        0.0
+      ],
+      "other_xy": [
+        100.0,
+        100.0
+      ],
+      "query_half": 1.0,
+      "rows": 1,
+      "swap": false
+    },
+    "method": "deterministic greedy parameter reduction; every accepted step re-probed",
+    "steps": [
+      {
+        "changed": {
+          "query_half": 0.5
+        },
+        "from": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "other_xy": [
+            100.0,
+            100.0
+          ],
+          "query_half": 1.0,
+          "rows": 1,
+          "swap": false
+        },
+        "still_diverges": true,
+        "to": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "other_xy": [
+            100.0,
+            100.0
+          ],
+          "query_half": 0.5,
+          "rows": 1,
+          "swap": false
+        }
+      }
+    ]
+  },
+  "minimized": true,
+  "mismatch_on": true,
+  "observed_pruning_off": {
+    "error": null,
+    "row_ids": [
+      1,
+      2
+    ],
+    "status": "ok"
+  },
+  "observed_pruning_on": {
+    "error": null,
+    "row_ids": [
+      1
+    ],
+    "status": "ok"
+  },
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "oracle_expected_row_ids": [
+    1,
+    2
+  ],
+  "pinned_version": "sedonadb==0.5.0",
+  "query": {
+    "box": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "kind": "intersects_box"
+  },
+  "repeat_matches": true,
+  "repeats": [
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1,
+          2
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "repeat": 1
+    },
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1,
+          2
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "repeat": 2
+    }
+  ],
+  "severity": "silent wrong pruning: missing rows",
+  "sql": "SELECT id FROM t WHERE ST_Intersects(geom, ST_GeomFromText('POLYGON((-0.5 -0.5,0.5 -0.5,0.5 0.5,-0.5 0.5,-0.5 -0.5))','OGC:CRS84')) ORDER BY id",
+  "status": "candidate; not maintainer-confirmed",
+  "title": "SedonaDB native row-group geostats use file column order instead of names",
+  "upstream_issue": "https://github.com/apache/sedona-db/issues/1687",
+  "upstream_state": "closed; fixed in PR #1688 merged 2026-12-18 (after pinned 0.5.0)"
+}

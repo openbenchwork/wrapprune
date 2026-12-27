@@ -1,0 +1,14 @@
+{
+  "expected_row_ids": [
+    1
+  ],
+  "fixture_id": "sedonadb_wrapped_bbox_contains_pruning",
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "query": {
+    "kind": "contains_point",
+    "point": [
+      179.0,
+      0.0
+    ]
+  }
+}

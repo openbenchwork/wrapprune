@@ -1,0 +1,206 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": ">=50 small GeoParquet files with paired spatial queries and independently brute-forced expected row IDs (including antimeridian, NaN, Z bounds).",
+      "id": "S1",
+      "observed": {
+        "cases": 112,
+        "category_case_counts": {
+          "antimeridian": 28,
+          "baseline_xy": 36,
+          "nan_bounds": 20,
+          "z_bounds": 28
+        },
+        "category_file_counts": {
+          "antimeridian": 14,
+          "baseline_xy": 18,
+          "nan_bounds": 10,
+          "z_bounds": 14
+        },
+        "files": 56,
+        "files_with_queries": 56,
+        "geo_metadata_valid_files": 56,
+        "oracle_mismatches": 0,
+        "oracle_rechecked_cases": 112,
+        "required_category_file_counts": {
+          "antimeridian": 14,
+          "nan_bounds": 10,
+          "z_bounds": 14
+        }
+      },
+      "passed": true,
+      "threshold": "files_with_queries >= 50; categories antimeridian/nan_bounds/z_bounds each >= 1 file; oracle recheck mismatches == 0"
+    },
+    {
+      "description": "runs >=2 real engines (e.g., DuckDB spatial, GDAL/OGR, SedonaDB, ClickHouse) with pruning on/off where supported; results repeat 2/2.",
+      "id": "S2",
+      "observed": {
+        "all_results_repeat_2_of_2": true,
+        "consistency_errors": [],
+        "engine_count": 4,
+        "engines": {
+          "duckdb": {
+            "all_repeat_2_of_2": true,
+            "modes": [
+              "on",
+              "off"
+            ],
+            "results": 224,
+            "supports_pruning_toggle": true,
+            "version": [
+              "2.0.1"
+            ]
+          },
+          "gdal": {
+            "all_repeat_2_of_2": true,
+            "modes": [
+              "on"
+            ],
+            "results": 112,
+            "supports_pruning_toggle": false,
+            "version": [
+              "3.12.4"
+            ]
+          },
+          "sedonadb": {
+            "all_repeat_2_of_2": true,
+            "modes": [
+              "on",
+              "off"
+            ],
+            "results": 224,
+            "supports_pruning_toggle": true,
+            "version": [
+              "0.5.0"
+            ]
+          },
+          "spark_sedona": {
+            "all_repeat_2_of_2": true,
+            "modes": [
+              "on",
+              "off"
+            ],
+            "results": 224,
+            "supports_pruning_toggle": true,
+            "version": [
+              "apache-sedona 1.9.1 / pyspark 4.1.4 / Spark 4.1.4"
+            ]
+          }
+        },
+        "engines_executed": [
+          "duckdb",
+          "gdal",
+          "sedonadb",
+          "spark_sedona"
+        ],
+        "results_repeat_2_of_2": 784,
+        "results_total": 784,
+        "toggle_engines": [
+          "duckdb",
+          "sedonadb",
+          "spark_sedona"
+        ]
+      },
+      "passed": true,
+      "threshold": "engines >= 2; pruning on/off for toggle engines; all results repeat 2/2"
+    },
+    {
+      "description": "reproduces the cited Sedona bug on an affected pinned version.",
+      "id": "S3",
+      "observed": {
+        "affected_pinned_version": true,
+        "reported_categories": {
+          "antimeridian": 28,
+          "z_bounds": 12
+        },
+        "reported_reproduced_count": 40,
+        "reproduced_cases_sample": [
+          "antimeridian_00_q1",
+          "antimeridian_00_q2",
+          "antimeridian_01_q1",
+          "antimeridian_01_q2",
+          "antimeridian_02_q1",
+          "antimeridian_02_q2",
+          "antimeridian_03_q1",
+          "antimeridian_03_q2",
+          "antimeridian_04_q1",
+          "antimeridian_04_q2"
+        ],
+        "reproduced_categories": [
+          "antimeridian",
+          "z_bounds"
+        ],
+        "reproduced_count": 40,
+        "sedona_report_consistent": true,
+        "spark_sedona_version": "apache-sedona 1.9.1 / pyspark 4.1.4 / Spark 4.1.4"
+      },
+      "passed": true,
+      "threshold": "affected pinned Apache Sedona (apache-sedona 1.9.1, pre-PR #3561 merge); >=1 seeded z_bounds/antimeridian case wrong with pushdown on and correct with pushdown off"
+    },
+    {
+      "description": "finds >=2 additional divergence cases beyond cited issues, each minimized and verified against the brute-force oracle and checked in as expected-answer fixtures (candidates, bounded search).",
+      "id": "S4",
+      "observed": {
+        "bounded_search_attempts": 15,
+        "bounded_search_controls": 3,
+        "candidate_ids": [
+          "sedonadb_native_geostats_column_order",
+          "sedonadb_nested_column_before_native_geometry",
+          "sedonadb_wrapped_bbox_contains_pruning"
+        ],
+        "candidates_reported": 3,
+        "oracle_and_checks_errors": [],
+        "prior_art_entries": 3,
+        "verified_candidates": 3
+      },
+      "passed": true,
+      "threshold": ">=2 verified minimized candidates, not cited issues, oracle-verified, engine mismatch with pruning on and oracle match with pruning off, repeat 2/2"
+    }
+  ],
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "all tested engines pass all specified cases",
+      "id": "K1",
+      "observed": {
+        "all_tested_engines_pass_all_specified_cases": false,
+        "divergence_results": 40,
+        "engine_count": 4,
+        "non_ambiguous_cases": 112
+      },
+      "triggered": false
+    },
+    {
+      "description": "<2 additional divergences",
+      "id": "K2",
+      "observed": {
+        "threshold_minimum": 2,
+        "verified_additional_candidates": 3
+      },
+      "triggered": false
+    },
+    {
+      "description": "<2 real engines can be executed",
+      "id": "K3",
+      "observed": {
+        "executed_real_engines": 4,
+        "threshold_minimum": 2
+      },
+      "triggered": false
+    },
+    {
+      "description": ">25% of cases semantically ambiguous",
+      "id": "K4",
+      "observed": {
+        "ambiguous_cases": 0,
+        "ambiguous_fraction": 0.0,
+        "threshold_max_fraction": 0.25,
+        "total_cases": 112
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "project": "wrapprune"
+}

@@ -1,0 +1,210 @@
+{
+  "caveat": null,
+  "cited_issue": false,
+  "dataset_directory": null,
+  "engine": "sedonadb",
+  "engine_version": "0.5.0",
+  "expected_row_ids": [
+    1
+  ],
+  "files": [
+    "fixtures/divergences/sedonadb_nested_column_before_native_geometry/data.parquet"
+  ],
+  "files_meta": [
+    {
+      "path": "fixtures/divergences/sedonadb_nested_column_before_native_geometry/data.parquet",
+      "sha256": "8f91894cd71f4a488b4991d97f2e90f1edd36ad7168bc0b1238baa944e587145",
+      "size_bytes": 3544
+    }
+  ],
+  "fixture_id": "sedonadb_nested_column_before_native_geometry",
+  "fixture_size_bytes": 3544,
+  "geometry_column": "geom",
+  "matches_off": true,
+  "mechanism": "Parquet leaf-to-top-level mapping panic when nested column precedes native Geometry",
+  "minimization": {
+    "final_params": {
+      "geom_xy": [
+        0.0,
+        0.0
+      ],
+      "nested_before": true,
+      "nested_fields": 1,
+      "nested_kind": "struct",
+      "query_half": 0.5,
+      "rows": 1
+    },
+    "initial_params": {
+      "geom_xy": [
+        0.5,
+        0.5
+      ],
+      "nested_before": true,
+      "nested_fields": 4,
+      "nested_kind": "struct",
+      "query_half": 1.0,
+      "rows": 1
+    },
+    "method": "deterministic greedy parameter reduction; every accepted step re-probed",
+    "steps": [
+      {
+        "changed": {
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "rows": 1
+        },
+        "from": {
+          "geom_xy": [
+            0.5,
+            0.5
+          ],
+          "nested_before": true,
+          "nested_fields": 4,
+          "nested_kind": "struct",
+          "query_half": 1.0,
+          "rows": 1
+        },
+        "still_diverges": true,
+        "to": {
+          "geom_xy": [
+            0.5,
+            0.5
+          ],
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "query_half": 1.0,
+          "rows": 1
+        }
+      },
+      {
+        "changed": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "query_half": 1.0
+        },
+        "from": {
+          "geom_xy": [
+            0.5,
+            0.5
+          ],
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "query_half": 1.0,
+          "rows": 1
+        },
+        "still_diverges": true,
+        "to": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "query_half": 1.0,
+          "rows": 1
+        }
+      },
+      {
+        "changed": {
+          "query_half": 0.5
+        },
+        "from": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "query_half": 1.0,
+          "rows": 1
+        },
+        "still_diverges": true,
+        "to": {
+          "geom_xy": [
+            0.0,
+            0.0
+          ],
+          "nested_before": true,
+          "nested_fields": 1,
+          "nested_kind": "struct",
+          "query_half": 0.5,
+          "rows": 1
+        }
+      }
+    ]
+  },
+  "minimized": true,
+  "mismatch_on": true,
+  "observed_pruning_off": {
+    "error": null,
+    "row_ids": [
+      1
+    ],
+    "status": "ok"
+  },
+  "observed_pruning_on": {
+    "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+    "row_ids": [],
+    "status": "error"
+  },
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "oracle_expected_row_ids": [
+    1
+  ],
+  "pinned_version": "sedonadb==0.5.0",
+  "query": {
+    "box": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "kind": "intersects_box"
+  },
+  "repeat_matches": true,
+  "repeats": [
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+        "row_ids": [],
+        "status": "error"
+      },
+      "repeat": 1
+    },
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+        "row_ids": [],
+        "status": "error"
+      },
+      "repeat": 2
+    }
+  ],
+  "severity": "engine panic on valid GeoParquet 2.0 file with a filtered spatial query",
+  "sql": "SELECT id FROM t WHERE ST_Intersects(geom, ST_GeomFromText('POLYGON((-0.5 -0.5,0.5 -0.5,0.5 0.5,-0.5 0.5,-0.5 -0.5))','OGC:CRS84')) ORDER BY id",
+  "status": "candidate; not maintainer-confirmed",
+  "title": "SedonaDB leaf-to-field mapping panics when a nested column precedes native geometry",
+  "upstream_issue": "https://github.com/apache/sedona-db/issues/1431",
+  "upstream_state": "closed; fixed in PR #1430 merged 2026-10-13 (after pinned 0.5.0)"
+}

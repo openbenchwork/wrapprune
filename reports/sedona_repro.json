@@ -1,0 +1,581 @@
+{
+  "affected_release_date": "2026-08-05",
+  "affected_version": "apache-sedona 1.9.1",
+  "control": "spark.sedona.geoparquet.spatialFilterPushDown=false returns oracle row IDs on the same files",
+  "engine": "spark_sedona",
+  "fix_reference": {
+    "merge_commit": "e3cb8ed2ebb080c338d1fa87c0425b02cfe07b0e",
+    "merged_at": "2026-11-19T08:12:29Z",
+    "note": "Fix merged after apache-sedona 1.9.1 was released; pinned 1.9.1 is affected.",
+    "pr": "https://github.com/apache/sedona/pull/3561"
+  },
+  "pinned_version": "apache-sedona 1.9.1 / pyspark 4.1.4 / Spark 4.1.4",
+  "reproduced": true,
+  "reproduced_by_category": {
+    "antimeridian": 28,
+    "z_bounds": 12
+  },
+  "reproduced_cases": [
+    {
+      "case_id": "antimeridian_00_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_00.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_00_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_00.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_01_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_01.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_01_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_01.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_02_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_02.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_02_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_02.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_03_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_03.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_03_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_03.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_04_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_04.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_04_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_04.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_05_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_05.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_05_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_05.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_06_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_06.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_06_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_06.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_07_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_07.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_07_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_07.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_08_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_08.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_08_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_08.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_09_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_09.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_09_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_09.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_10_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_10.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_10_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_10.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_11_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_11.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_11_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_11.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_12_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_12.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_12_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_12.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_13_q1",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        1
+      ],
+      "file": "fixtures/corpus/antimeridian_13.parquet",
+      "observed_pushdown_off": [
+        1
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "antimeridian_13_q2",
+      "category": "antimeridian",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/antimeridian_13.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_00_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_00.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_01_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_01.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_02_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_02.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_03_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_03.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_04_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_04.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_05_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_05.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_06_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_06.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_07_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_07.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_08_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_08.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_09_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_09.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_12_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_12.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    },
+    {
+      "case_id": "z_bounds_13_q2",
+      "category": "z_bounds",
+      "expected_row_ids": [
+        2
+      ],
+      "file": "fixtures/corpus/z_bounds_13.parquet",
+      "observed_pushdown_off": [
+        2
+      ],
+      "observed_pushdown_on": [],
+      "status_pushdown_off": "ok",
+      "status_pushdown_on": "ok"
+    }
+  ],
+  "reproduced_count": 40
+}

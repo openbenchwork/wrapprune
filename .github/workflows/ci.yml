@@ -1,0 +1,93 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    name: unit (offline) + gate freshness
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+      - name: Sync pinned dependencies
+        run: uv sync --frozen --extra dev
+      - name: Lint
+        run: uv run ruff check .
+      - name: Unit tests (offline)
+        run: uv run pytest -m "not live" -q
+      - name: Verify checked-in gate evidence is fresh
+        run: uv run python experiments/check_gate.py --verify-fresh
+      - name: Build wheel and sdist
+        run: uv build
+
+  live:
+    name: live engines (DuckDB, SedonaDB, GDAL, Spark Sedona)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.11.32"
+      - name: Install pinned GDAL/OGR runtime
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: gdal
+          create-args: >-
+            python=3.12
+            gdal=3.12.4
+            libgdal-arrow-parquet=3.12.4
+          condarc: |
+            channels:
+              - conda-forge
+            channel_priority: strict
+      - name: Link GDAL runtime under .runtime/gdal
+        shell: bash -el {0}
+        run: |
+          mkdir -p .runtime
+          python -c "from osgeo import gdal; print('GDAL', gdal.__version__)"
+          PREFIX="$(python -c 'import sys; print(sys.prefix)')"
+          ln -sfn "$PREFIX" .runtime/gdal
+      - name: Sync pinned dependencies including sedona extra
+        run: uv sync --frozen --extra dev --extra sedona
+      - name: Preinstall DuckDB spatial extension under .runtime/duckdb
+        run: |
+          mkdir -p .runtime/duckdb
+          uv run python - <<'PY'
+          import duckdb, os
+          con = duckdb.connect(config={"extension_directory": os.path.abspath(".runtime/duckdb")})
+          con.execute("INSTALL spatial")
+          con.execute("LOAD spatial")
+          print(con.execute("SELECT extension_version FROM duckdb_extensions() WHERE extension_name='spatial'").fetchone())
+          con.close()
+          PY
+      - name: Live engine tests
+        run: uv run pytest -m live -q
+      - name: Full experiment and gate recomputation on fresh live runs
+        run: |
+          uv run python experiments/run_experiment.py --repeats 2
+          uv run python experiments/check_gate.py
+          uv run python experiments/check_gate.py --verify-fresh
+      - name: Upload reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate-reports
+          path: reports/

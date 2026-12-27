@@ -1,0 +1,157 @@
+{
+  "bounded_search_report": "reports/search.json",
+  "candidates": [
+    {
+      "caveat": null,
+      "cited_issue": false,
+      "engine": "sedonadb",
+      "engine_version": "0.5.0",
+      "expected_row_ids": [
+        1,
+        2
+      ],
+      "files": [
+        {
+          "path": "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/a.parquet",
+          "sha256": "6e3e15d0588d2de1d84039f89301c616b445fdd5955578705b061882347aee94",
+          "size_bytes": 5720
+        },
+        {
+          "path": "fixtures/divergences/sedonadb_native_geostats_column_order/dataset/b.parquet",
+          "sha256": "7a979c7cf138641899893e26de5ee76bb6c3578b046dc7f6aee1fa000ba71d9a",
+          "size_bytes": 5720
+        }
+      ],
+      "fixture_dir": "fixtures/divergences/sedonadb_native_geostats_column_order",
+      "fixture_size_bytes": 11440,
+      "id": "sedonadb_native_geostats_column_order",
+      "matches_off": true,
+      "mechanism": "native row-group GeoStatistics mapped to table schema positions instead of file column names",
+      "minimized": true,
+      "mismatch_on": true,
+      "observed_pruning_off": {
+        "error": null,
+        "row_ids": [
+          1,
+          2
+        ],
+        "status": "ok"
+      },
+      "observed_pruning_on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "oracle_expected_row_ids": [
+        1,
+        2
+      ],
+      "oracle_verified": true,
+      "reduction_steps": 1,
+      "repeat_matches": true,
+      "severity": "silent wrong pruning: missing rows",
+      "status": "candidate; not maintainer-confirmed",
+      "title": "SedonaDB native row-group geostats use file column order instead of names",
+      "upstream_issue": "https://github.com/apache/sedona-db/issues/1687",
+      "upstream_state": "closed; fixed in PR #1688 merged 2026-12-18 (after pinned 0.5.0)"
+    },
+    {
+      "caveat": null,
+      "cited_issue": false,
+      "engine": "sedonadb",
+      "engine_version": "0.5.0",
+      "expected_row_ids": [
+        1
+      ],
+      "files": [
+        {
+          "path": "fixtures/divergences/sedonadb_nested_column_before_native_geometry/data.parquet",
+          "sha256": "8f91894cd71f4a488b4991d97f2e90f1edd36ad7168bc0b1238baa944e587145",
+          "size_bytes": 3544
+        }
+      ],
+      "fixture_dir": "fixtures/divergences/sedonadb_nested_column_before_native_geometry",
+      "fixture_size_bytes": 3544,
+      "id": "sedonadb_nested_column_before_native_geometry",
+      "matches_off": true,
+      "mechanism": "Parquet leaf-to-top-level mapping panic when nested column precedes native Geometry",
+      "minimized": true,
+      "mismatch_on": true,
+      "observed_pruning_off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "observed_pruning_on": {
+        "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+        "row_ids": [],
+        "status": "error"
+      },
+      "oracle_expected_row_ids": [
+        1
+      ],
+      "oracle_verified": true,
+      "reduction_steps": 3,
+      "repeat_matches": true,
+      "severity": "engine panic on valid GeoParquet 2.0 file with a filtered spatial query",
+      "status": "candidate; not maintainer-confirmed",
+      "title": "SedonaDB leaf-to-field mapping panics when a nested column precedes native geometry",
+      "upstream_issue": "https://github.com/apache/sedona-db/issues/1431",
+      "upstream_state": "closed; fixed in PR #1430 merged 2026-10-13 (after pinned 0.5.0)"
+    },
+    {
+      "caveat": "antimeridian themed like cited wrapped-box reports, but distinct engine (SedonaDB) and distinct interval-containment defect fixed in issue/PR #1650; not counted as needed when the other two candidates are counted",
+      "cited_issue": false,
+      "engine": "sedonadb",
+      "engine_version": "0.5.0",
+      "expected_row_ids": [
+        1
+      ],
+      "files": [
+        {
+          "path": "fixtures/divergences/sedonadb_wrapped_bbox_contains_pruning/data.parquet",
+          "sha256": "ea37a52a72599a38e0b3d5c87b0d7fd7dde7fae0bf636a9ca879d522055adcec",
+          "size_bytes": 1222
+        }
+      ],
+      "fixture_dir": "fixtures/divergences/sedonadb_wrapped_bbox_contains_pruning",
+      "fixture_size_bytes": 1222,
+      "id": "sedonadb_wrapped_bbox_contains_pruning",
+      "matches_off": true,
+      "mechanism": "WraparoundInterval::contains_interval returns false for an interval contained in the right wing of a wrapped bbox",
+      "minimized": true,
+      "mismatch_on": true,
+      "observed_pruning_off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "observed_pruning_on": {
+        "error": null,
+        "row_ids": [],
+        "status": "ok"
+      },
+      "oracle_expected_row_ids": [
+        1
+      ],
+      "oracle_verified": true,
+      "reduction_steps": 1,
+      "repeat_matches": true,
+      "severity": "silent wrong pruning: ST_Contains/ST_Covers/ST_Equals return no rows",
+      "status": "candidate; not maintainer-confirmed",
+      "title": "SedonaDB wraparound interval containment prunes ST_Contains/ST_Covers on wrapped file bbox",
+      "upstream_issue": "https://github.com/apache/sedona-db/issues/1650",
+      "upstream_state": "closed; fixed in PR #1650 merged 2026-12-14 (after pinned 0.5.0)"
+    }
+  ],
+  "count_additional_divergences": 3,
+  "honesty_note": "All three candidates reproduce SedonaDB 0.5.0 defects that were subsequently reported and fixed upstream (see prior-art.json). They are minimized fixtures for additional divergences beyond the three cited proposal issues, not claims of novel bug discovery.",
+  "prior_art_report": "reports/prior-art.json",
+  "required_minimum": 2
+}

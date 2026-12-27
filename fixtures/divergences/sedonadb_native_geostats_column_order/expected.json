@@ -1,0 +1,17 @@
+{
+  "expected_row_ids": [
+    1,
+    2
+  ],
+  "fixture_id": "sedonadb_native_geostats_column_order",
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "query": {
+    "box": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "kind": "intersects_box"
+  }
+}

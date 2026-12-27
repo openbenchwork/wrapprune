@@ -1,0 +1,621 @@
+{
+  "bounded_scope": "3 targeted structural families (4-6 seeds each) plus ordinary controls; not an exhaustive fuzzer; no network search in this script",
+  "candidate_count": 3,
+  "controls": [
+    {
+      "expected_row_ids": [
+        1
+      ],
+      "family": "nested_column_before_native_geometry",
+      "observed_off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "observed_on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "params": {
+        "geom_xy": [
+          0.5,
+          0.5
+        ],
+        "nested_before": false,
+        "nested_fields": 1,
+        "nested_kind": "struct",
+        "query_half": 1.0,
+        "rows": 1
+      },
+      "seed_index": 4,
+      "status": "control passed (no pruning divergence)"
+    },
+    {
+      "expected_row_ids": [
+        1
+      ],
+      "family": "wrapped_bbox_contains_pruning",
+      "observed_off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "observed_on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "params": {
+        "east": -170.0,
+        "geometry_style": "native",
+        "point_x": -179.0,
+        "predicate": "ST_Contains",
+        "west": 170.0
+      },
+      "seed_index": 3,
+      "status": "control passed (no pruning divergence)"
+    },
+    {
+      "expected_row_ids": [
+        1
+      ],
+      "family": "wrapped_bbox_contains_pruning",
+      "observed_off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "observed_on": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "params": {
+        "east": -170.0,
+        "geometry_style": "native",
+        "point_x": 179.0,
+        "predicate": "ST_Intersects",
+        "west": 170.0
+      },
+      "seed_index": 4,
+      "status": "control passed (no pruning divergence)"
+    }
+  ],
+  "families": [
+    {
+      "attempts": 4,
+      "divergences_found": 4,
+      "family": "native_geostats_column_order",
+      "runs": [
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1,
+              2
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "geom_xy": [
+              0.0,
+              0.0
+            ],
+            "other_xy": [
+              100.0,
+              100.0
+            ],
+            "query_half": 1.0,
+            "rows": 1,
+            "swap": false
+          },
+          "seed_index": 0
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1,
+              2
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "geom_xy": [
+              0.0,
+              0.0
+            ],
+            "other_xy": [
+              100.0,
+              100.0
+            ],
+            "query_half": 5.0,
+            "rows": 1,
+            "swap": false
+          },
+          "seed_index": 1
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1,
+            2
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1,
+              2
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "geom_xy": [
+              5.0,
+              5.0
+            ],
+            "other_xy": [
+              50.0,
+              50.0
+            ],
+            "query_half": 2.0,
+            "rows": 1,
+            "swap": true
+          },
+          "seed_index": 2
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1,
+              2
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "geom_xy": [
+              10.0,
+              10.0
+            ],
+            "other_xy": [
+              100.0,
+              100.0
+            ],
+            "query_half": 3.0,
+            "rows": 2,
+            "swap": false
+          },
+          "seed_index": 3
+        }
+      ],
+      "title": "SedonaDB native row-group geostats use file column order instead of names"
+    },
+    {
+      "attempts": 5,
+      "divergences_found": 4,
+      "family": "nested_column_before_native_geometry",
+      "runs": [
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+            "row_ids": [],
+            "status": "error"
+          },
+          "params": {
+            "geom_xy": [
+              0.5,
+              0.5
+            ],
+            "nested_before": true,
+            "nested_fields": 4,
+            "nested_kind": "struct",
+            "query_half": 1.0,
+            "rows": 1
+          },
+          "seed_index": 0
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+            "row_ids": [],
+            "status": "error"
+          },
+          "params": {
+            "geom_xy": [
+              0.5,
+              0.5
+            ],
+            "nested_before": true,
+            "nested_fields": 2,
+            "nested_kind": "struct",
+            "query_half": 1.0,
+            "rows": 1
+          },
+          "seed_index": 1
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+            "row_ids": [],
+            "status": "error"
+          },
+          "params": {
+            "geom_xy": [
+              0.5,
+              0.5
+            ],
+            "nested_before": true,
+            "nested_fields": 1,
+            "nested_kind": "struct",
+            "query_half": 1.0,
+            "rows": 1
+          },
+          "seed_index": 2
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": "PanicException: index out of bounds: the len is 2 but the index is 2",
+            "row_ids": [],
+            "status": "error"
+          },
+          "params": {
+            "geom_xy": [
+              0.5,
+              0.5
+            ],
+            "nested_before": true,
+            "nested_fields": 1,
+            "nested_kind": "list",
+            "query_half": 1.0,
+            "rows": 1
+          },
+          "seed_index": 3
+        },
+        {
+          "divergence": false,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": false,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "geom_xy": [
+              0.5,
+              0.5
+            ],
+            "nested_before": false,
+            "nested_fields": 1,
+            "nested_kind": "struct",
+            "query_half": 1.0,
+            "rows": 1
+          },
+          "seed_index": 4
+        }
+      ],
+      "title": "SedonaDB leaf-to-field mapping panics when a nested column precedes native geometry"
+    },
+    {
+      "attempts": 6,
+      "divergences_found": 4,
+      "family": "wrapped_bbox_contains_pruning",
+      "runs": [
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "native",
+            "point_x": 179.0,
+            "predicate": "ST_Contains",
+            "west": 170.0
+          },
+          "seed_index": 0
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "native",
+            "point_x": 179.0,
+            "predicate": "ST_Covers",
+            "west": 170.0
+          },
+          "seed_index": 1
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "native",
+            "point_x": 179.0,
+            "predicate": "ST_Equals",
+            "west": 170.0
+          },
+          "seed_index": 2
+        },
+        {
+          "divergence": false,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": false,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "native",
+            "point_x": -179.0,
+            "predicate": "ST_Contains",
+            "west": 170.0
+          },
+          "seed_index": 3
+        },
+        {
+          "divergence": false,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": false,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "native",
+            "point_x": 179.0,
+            "predicate": "ST_Intersects",
+            "west": 170.0
+          },
+          "seed_index": 4
+        },
+        {
+          "divergence": true,
+          "expected_row_ids": [
+            1
+          ],
+          "matches_off": true,
+          "mismatch_on": true,
+          "observed_off": {
+            "error": null,
+            "row_ids": [
+              1
+            ],
+            "status": "ok"
+          },
+          "observed_on": {
+            "error": null,
+            "row_ids": [],
+            "status": "ok"
+          },
+          "params": {
+            "east": -170.0,
+            "geometry_style": "plain",
+            "point_x": 179.0,
+            "predicate": "ST_Contains",
+            "west": 170.0
+          },
+          "seed_index": 5
+        }
+      ],
+      "title": "SedonaDB wraparound interval containment prunes ST_Contains/ST_Covers on wrapped file bbox"
+    }
+  ],
+  "selected_candidates": [
+    "sedonadb_native_geostats_column_order",
+    "sedonadb_nested_column_before_native_geometry",
+    "sedonadb_wrapped_bbox_contains_pruning"
+  ],
+  "total_attempts": 15,
+  "total_divergences": 12
+}

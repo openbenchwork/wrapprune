@@ -1,0 +1,43 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "sedonadb_native_geostats_column_order",
+      "finding": "Same signature as upstream issue #1687: native geostats keyed by table schema position instead of file column names; present in sedonadb 0.5.0.",
+      "matched_fix": "https://github.com/apache/sedona-db/pull/1688 (merged 2026-12-18)",
+      "matched_issue": "https://github.com/apache/sedona-db/issues/1687"
+    },
+    {
+      "candidate_id": "sedonadb_nested_column_before_native_geometry",
+      "finding": "Same signature as upstream issue #1431: leaf-to-field mapping panic when a nested column precedes native Geometry; present in sedonadb 0.5.0.",
+      "matched_fix": "https://github.com/apache/sedona-db/pull/1430 (merged 2026-10-13)",
+      "matched_issue": "https://github.com/apache/sedona-db/issues/1431"
+    },
+    {
+      "candidate_id": "sedonadb_wrapped_bbox_contains_pruning",
+      "finding": "Same code path fixed in #1650: WraparoundInterval::contains_interval rejects contained intervals in the right wing of a wrapped bbox in sedonadb 0.5.0.",
+      "matched_fix": "https://github.com/apache/sedona-db/pull/1650 (merged 2026-12-14)",
+      "matched_issue": "https://github.com/apache/sedona-db/issues/1650"
+    }
+  ],
+  "novelty_note": "Bounded issue-tracker search found an upstream report for all three additional divergences; wrapprune does not claim novel bug discovery. The fixtures are minimized expected-answer GeoParquet cases reproducible on pinned sedonadb 0.5.0.",
+  "queries": [
+    {
+      "purpose": "find SedonaDB defects fixed after pinned release 0.5.0 (2026-10-05)",
+      "query": "repo:apache/sedona-db is:issue is:closed created:>2026-10-01"
+    },
+    {
+      "purpose": "pruning-related issues",
+      "query": "repo:apache/sedona-db pruning in:title,body"
+    },
+    {
+      "purpose": "GeoParquet reader issues",
+      "query": "repo:apache/sedona-db geoparquet in:title,body"
+    },
+    {
+      "purpose": "bbox/interval issues",
+      "query": "repo:apache/sedona-db bbox in:title,body"
+    }
+  ],
+  "search_date": "2026-12-27",
+  "tool": "gh api search/issues and gh api repos/.../issues (GitHub REST API)"
+}

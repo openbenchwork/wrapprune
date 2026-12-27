@@ -1,0 +1,129 @@
+{
+  "caveat": "antimeridian themed like cited wrapped-box reports, but distinct engine (SedonaDB) and distinct interval-containment defect fixed in issue/PR #1650; not counted as needed when the other two candidates are counted",
+  "cited_issue": false,
+  "dataset_directory": null,
+  "engine": "sedonadb",
+  "engine_version": "0.5.0",
+  "expected_row_ids": [
+    1
+  ],
+  "files": [
+    "fixtures/divergences/sedonadb_wrapped_bbox_contains_pruning/data.parquet"
+  ],
+  "files_meta": [
+    {
+      "path": "fixtures/divergences/sedonadb_wrapped_bbox_contains_pruning/data.parquet",
+      "sha256": "ea37a52a72599a38e0b3d5c87b0d7fd7dde7fae0bf636a9ca879d522055adcec",
+      "size_bytes": 1222
+    }
+  ],
+  "fixture_id": "sedonadb_wrapped_bbox_contains_pruning",
+  "fixture_size_bytes": 1222,
+  "geometry_column": "geometry",
+  "matches_off": true,
+  "mechanism": "WraparoundInterval::contains_interval returns false for an interval contained in the right wing of a wrapped bbox",
+  "minimization": {
+    "final_params": {
+      "east": -170.0,
+      "geometry_style": "plain",
+      "point_x": 179.0,
+      "predicate": "ST_Contains",
+      "west": 170.0
+    },
+    "initial_params": {
+      "east": -170.0,
+      "geometry_style": "native",
+      "point_x": 179.0,
+      "predicate": "ST_Contains",
+      "west": 170.0
+    },
+    "method": "deterministic greedy parameter reduction; every accepted step re-probed",
+    "steps": [
+      {
+        "changed": {
+          "geometry_style": "plain"
+        },
+        "from": {
+          "east": -170.0,
+          "geometry_style": "native",
+          "point_x": 179.0,
+          "predicate": "ST_Contains",
+          "west": 170.0
+        },
+        "still_diverges": true,
+        "to": {
+          "east": -170.0,
+          "geometry_style": "plain",
+          "point_x": 179.0,
+          "predicate": "ST_Contains",
+          "west": 170.0
+        }
+      }
+    ]
+  },
+  "minimized": true,
+  "mismatch_on": true,
+  "observed_pruning_off": {
+    "error": null,
+    "row_ids": [
+      1
+    ],
+    "status": "ok"
+  },
+  "observed_pruning_on": {
+    "error": null,
+    "row_ids": [],
+    "status": "ok"
+  },
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "oracle_expected_row_ids": [
+    1
+  ],
+  "pinned_version": "sedonadb==0.5.0",
+  "query": {
+    "kind": "contains_point",
+    "point": [
+      179.0,
+      0.0
+    ]
+  },
+  "repeat_matches": true,
+  "repeats": [
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": null,
+        "row_ids": [],
+        "status": "ok"
+      },
+      "repeat": 1
+    },
+    {
+      "off": {
+        "error": null,
+        "row_ids": [
+          1
+        ],
+        "status": "ok"
+      },
+      "on": {
+        "error": null,
+        "row_ids": [],
+        "status": "ok"
+      },
+      "repeat": 2
+    }
+  ],
+  "severity": "silent wrong pruning: ST_Contains/ST_Covers/ST_Equals return no rows",
+  "sql": "SELECT id FROM t WHERE ST_Contains(geometry, ST_GeomFromText('POINT (179.0 0)','OGC:CRS84')) ORDER BY id",
+  "status": "candidate; not maintainer-confirmed",
+  "title": "SedonaDB wraparound interval containment prunes ST_Contains/ST_Covers on wrapped file bbox",
+  "upstream_issue": "https://github.com/apache/sedona-db/issues/1650",
+  "upstream_state": "closed; fixed in PR #1650 merged 2026-12-14 (after pinned 0.5.0)"
+}

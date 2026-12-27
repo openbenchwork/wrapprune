@@ -1,0 +1,16 @@
+{
+  "expected_row_ids": [
+    1
+  ],
+  "fixture_id": "sedonadb_nested_column_before_native_geometry",
+  "oracle": "wrapprune.oracle (raw WKB brute force; no engine, no metadata bbox)",
+  "query": {
+    "box": [
+      -0.5,
+      -0.5,
+      0.5,
+      0.5
+    ],
+    "kind": "intersects_box"
+  }
+}
