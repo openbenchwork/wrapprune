@@ -71,9 +71,9 @@ def info() -> dict:
         base["error"] = str(exc)
         return base
     jh, jerr = _java_home()
-    if jh is None:
+    if jh is None or jerr:
         base["version"] = f"apache-sedona {sedona_version} / pyspark {pyspark_version}"
-        base["error"] = jerr
+        base["error"] = jerr or "invalid java home"
         return base
     root = project_root()
     try:
@@ -139,7 +139,15 @@ def run_corpus(corpus: dict, repeats: int = 2) -> tuple[list[dict], dict]:
             timeout=1200,
         )
         if proc.returncode != 0 or not out_path.exists():
-            err = f"spark worker failed rc={proc.returncode}: {(proc.stderr or proc.stdout)[-800:]}"
+            (runtime / f"spark_worker_failed_{repeat}.stderr").write_text(proc.stderr or "")
+            (runtime / f"spark_worker_failed_{repeat}.stdout").write_text(proc.stdout or "")
+            stderr = proc.stderr or ""
+            stdout = proc.stdout or ""
+            err = (
+                f"spark worker failed rc={proc.returncode} "
+                f"java_home={java_home}; stdout_head={stdout[:600]!r}; "
+                f"stderr_head={stderr[:1200]!r}; stderr_tail={stderr[-600:]!r}"
+            )
             for case in cases:
                 for mode in PRUNING_MODES:
                     records.append(
