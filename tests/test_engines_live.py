@@ -117,7 +117,7 @@ def test_live_spark_sedona_reproduces_cited_bug_on_subset():
         expected = sorted(c["expected_row_ids"])
         on = by[(c["case_id"], "on")]
         off = by[(c["case_id"], "off")]
-        assert on["status"] == "ok"
-        assert off["status"] == "ok"
+        assert on["status"] == "ok", on["error"]
+        assert off["status"] == "ok", off["error"]
         assert sorted(on["observed_row_ids"]) != expected, c["case_id"]
         assert sorted(off["observed_row_ids"]) == expected, c["case_id"]
