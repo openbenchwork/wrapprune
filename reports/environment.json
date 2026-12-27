@@ -39,7 +39,7 @@
     },
     "spark_sedona": {
       "available": true,
-      "java_home": "/home/moy/workspaces/projects/wrapprune/.runtime/jdk",
+      "java_home": ".runtime/jdk",
       "name": "spark_sedona",
       "package": "apache-sedona==1.9.1 (sedona-spark-shaded-4.1_2.13:1.9.1, geotools-wrapper:1.9.1-33.5) + pyspark==4.1.4",
       "pruning_modes": [

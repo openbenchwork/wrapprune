@@ -204,7 +204,7 @@ def build_environment(root: Path, engine_infos: dict) -> dict:
             "pytest": _version_of("pytest"),
             "ruff": _version_of("ruff"),
         },
-        "engines": engine_infos,
+        "engines": _sanitize_engine_infos(engine_infos, root),
         "runtime_dir": ".runtime (ignored by git; JDK, GDAL conda env, Spark Ivy jars, DuckDB extension)",
         "resource_bounds": {
             "spark_driver_memory": "1500m",
